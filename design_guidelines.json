@@ -1,0 +1,172 @@
+{
+  "theme_archetype": {
+    "domain": "Health/Wellness/Spa",
+    "theme": "Hybrid (High-Contrast Light & Dark Sections)",
+    "archetype": "Archetype 5 (Jewel & Luxury) mixed with Archetype 1 (Organic & Earthy)",
+    "description": "A premium, modern spa website utilizing high-contrast black and white for a luxury foundation, layered with golden accents for elegance, and light green/orange touches for organic warmth. The aesthetic is clean, spacious, and highly professional."
+  },
+  "colors": {
+    "background": {
+      "primary": "#FFFFFF",
+      "secondary": "#0A0A0A",
+      "soft_green": "#F0FDF4",
+      "soft_gray": "#F9FAFB"
+    },
+    "text": {
+      "primary_dark": "#0A0A0A",
+      "secondary_dark": "#4B5563",
+      "primary_light": "#FFFFFF",
+      "secondary_light": "#D1D5DB"
+    },
+    "accent": {
+      "golden": "#D4AF37",
+      "golden_hover": "#B3932E",
+      "light_green": "#86EFAC",
+      "orange": "#F97316",
+      "orange_hover": "#EA580C"
+    },
+    "border": {
+      "light": "#E5E7EB",
+      "dark": "#1F2937",
+      "golden_subtle": "rgba(212, 175, 55, 0.3)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Cormorant Garamond, serif",
+      "body": "Outfit, sans-serif"
+    },
+    "rules": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-none text-primary_dark (or white on dark bg)",
+      "h2": "text-3xl sm:text-4xl tracking-tight leading-snug",
+      "h3": "text-xl sm:text-2xl",
+      "body": "text-base leading-relaxed text-secondary_dark",
+      "overline": "uppercase tracking-[0.2em] text-xs font-semibold text-golden"
+    }
+  },
+  "layout_spacing": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_padding": "py-20 lg:py-32",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8",
+    "card_padding": "p-8",
+    "radius": "rounded-2xl"
+  },
+  "components": {
+    "top_bar": {
+      "style": "bg-secondary text-primary_light text-sm py-2 px-4 flex justify-between items-center",
+      "content": "Pinned contact info (Phone: +371-24799533, Email: andrespa.riga@gmail.com)"
+    },
+    "header": {
+      "style": "sticky top-0 z-50 bg-primary/90 backdrop-blur-xl border-b border-light",
+      "nav_links": ["Par mani", "Kontakti", "Apmaksa", "Konsultācija", "Sadarbība"],
+      "language_switcher": {
+        "style": "flex space-x-2 items-center",
+        "buttons": "LV (Main), RU, EN, DE",
+        "active_state": "text-golden font-bold underline decoration-2 underline-offset-4",
+        "inactive_state": "text-secondary_dark hover:text-golden transition-colors"
+      }
+    },
+    "hero_section": {
+      "layout": "Relative container with full-width image, minimum 80vh height.",
+      "overlay": "bg-gradient-to-r from-black/80 via-black/50 to-transparent",
+      "content_alignment": "left-aligned, vertical center",
+      "cta": "bg-golden text-white hover:bg-golden_hover px-8 py-4 rounded-full font-body uppercase tracking-widest text-sm"
+    },
+    "service_category_card": {
+      "style": "bg-white border border-light rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col h-full",
+      "image_container": "h-48 overflow-hidden relative",
+      "image_style": "w-full h-full object-cover group-hover:scale-105 transition-transform duration-700",
+      "content": "p-8 flex-1 flex flex-col",
+      "heading": "font-heading text-2xl mb-4 text-primary_dark",
+      "item_list": "space-y-3 mt-4 flex-1",
+      "item_row": "flex justify-between items-center text-sm font-body border-b border-gray-100 pb-2 last:border-0",
+      "item_name": "text-primary_dark font-medium",
+      "item_meta": "text-secondary_dark text-xs flex gap-2 items-center",
+      "item_price": "text-golden font-semibold"
+    }
+  },
+  "content_structure": {
+    "categories": [
+      {
+        "name": "KLASISKĀ MASĀŽA",
+        "image_slug": "classic_massage",
+        "items": [
+          {"name": "Muguras masāža", "duration": "30 min", "price": "€30"},
+          {"name": "Pilna ķermeņa masāža", "duration": "60 min", "price": "€50"},
+          {"name": "Kakla un plecu masāža", "duration": "20 min", "price": "€20"},
+          {"name": "Kāju masāža", "duration": "30 min", "price": "€25"}
+        ]
+      },
+      {
+        "name": "SPORTA MASĀŽA",
+        "image_slug": "sports_massage",
+        "items": [
+          {"name": "Kāju sporta masāža", "duration": "40 min", "price": "€40"},
+          {"name": "Pilna ķermeņa sporta", "duration": "60 min", "price": "€60"},
+          {"name": "Muguras dziļo audu", "duration": "45 min", "price": "€45"},
+          {"name": "Roku un plecu zona", "duration": "30 min", "price": "€35"}
+        ]
+      },
+      {
+        "name": "RELAX un SPA PROCEDŪRAS",
+        "image_slug": "relax_spa",
+        "items": [
+          {"name": "Aromterapijas masāža", "duration": "60 min", "price": "€55"},
+          {"name": "Karsto akmeņu masāža", "duration": "75 min", "price": "€70"},
+          {"name": "Galvas masāža", "duration": "20 min", "price": "€20"},
+          {"name": "SPA rituāls 'Miers'", "duration": "90 min", "price": "€85"}
+        ]
+      },
+      {
+        "name": "PRET-CELLULĪTA",
+        "image_slug": "anti_cellulite",
+        "items": [
+          {"name": "Problēmzonu masāža", "duration": "40 min", "price": "€45"},
+          {"name": "Vakuuma masāža", "duration": "30 min", "price": "€35"},
+          {"name": "Medus masāža", "duration": "45 min", "price": "€50"},
+          {"name": "Ietīšanas procedūra", "duration": "60 min", "price": "€65"}
+        ]
+      },
+      {
+        "name": "MANUĀLĀ LIMFODRENĀŽA",
+        "image_slug": "lymphatic_massage",
+        "items": [
+          {"name": "Kāju limfodrenāža", "duration": "45 min", "price": "€40"},
+          {"name": "Pilna ķermeņa limfodrenāža", "duration": "75 min", "price": "€65"},
+          {"name": "Roku limfodrenāža", "duration": "30 min", "price": "€30"},
+          {"name": "Sejas limfodrenāža", "duration": "20 min", "price": "€25"}
+        ]
+      },
+      {
+        "name": "DĀVANU KARTES",
+        "image_slug": "gift_card",
+        "items": [
+          {"name": "Dāvanu karte €50", "duration": "-", "price": "€50"},
+          {"name": "Dāvanu karte €100", "duration": "-", "price": "€100"},
+          {"name": "Dāvanu karte €150", "duration": "-", "price": "€150"},
+          {"name": "SPA Diena Diviem", "duration": "120 min", "price": "€180"}
+        ]
+      }
+    ]
+  },
+  "media": {
+    "hero_spa_room": "https://static.prod-images.emergentagent.com/jobs/9fc60a3c-a5e3-4821-bb08-2b1f11497201/images/6dcf24b61fcf0e04e7e296d0933ec6d34e5c7d73f2098b0d72709062cc8e948f.png",
+    "relax_spa": "https://static.prod-images.emergentagent.com/jobs/9fc60a3c-a5e3-4821-bb08-2b1f11497201/images/e4e0dba9292aa3b88651cd5279c1b9dc70c1884fd431134479d5f9315bbeaf29.png",
+    "gift_card": "https://static.prod-images.emergentagent.com/jobs/9fc60a3c-a5e3-4821-bb08-2b1f11497201/images/5cdd02425900037fe70064bad3c68a0289442be657fe0486159766503ae35635.png",
+    "sports_massage": "https://static.prod-images.emergentagent.com/jobs/9fc60a3c-a5e3-4821-bb08-2b1f11497201/images/d01199616644c22700f7da579142db71f1e44bbf9afd33c5c23320773b74349b.png",
+    "anti_cellulite": "https://static.prod-images.emergentagent.com/jobs/9fc60a3c-a5e3-4821-bb08-2b1f11497201/images/8acaaa87c51a9b6033196487795d079c9722412173c2ca6f9cadeefaa2222255.png",
+    "classic_massage": "https://static.prod-images.emergentagent.com/jobs/9fc60a3c-a5e3-4821-bb08-2b1f11497201/images/dfc3bda6326ab412f81e87285d724016e983daa7fc70decb80f30846e4f8a917.png",
+    "lymphatic_massage": "https://static.prod-images.emergentagent.com/jobs/9fc60a3c-a5e3-4821-bb08-2b1f11497201/images/c22b4f0a075c72e4b379f949318e31b9a862055c85ae2ca1e5413e7b37b998be.png",
+    "city_skyline": "https://images.unsplash.com/photo-1566082544790-53f82bed239e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxsYXR2aWElMjByaWdhJTIwc2t5bGluZXxlbnwwfHx8fDE3NzkyOTUyNzV8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "1. Setup Tailwind using the colors specified above (black/white/golden/orange/light green). Do not deviate into generic shades of blue/gray.",
+    "2. Add 'Cormorant Garamond' and 'Outfit' fonts from Google Fonts. Apply them via Tailwind config.",
+    "3. Build a top bar containing the pinned contact info. Below it, build the main navigation header with the 4-language switcher. Ensure all elements have `data-testid` attributes.",
+    "4. Construct the hero section using the `hero_spa_room` media URL. Add a dark gradient overlay to ensure the 'ANDRE SPA' text is perfectly readable. Include a strong CTA button in Golden or Orange.",
+    "5. Create a Services section containing a 6-card grid. Map the provided categories, respective images, and the 4 dummy items per category precisely.",
+    "6. Make sure there are informational sections or placeholders for: 'Par mani', 'Kontakti', 'Apmaksa', 'Konsultācija', 'Sadarbība'. These can be simple text blocks or links scrolling down to specific sections.",
+    "7. Add a footer with social links (Facebook, Instagram, Telegram).",
+    "8. Stick rigorously to the provided content structure (Latvian text) and the design logic described here. Everything should feel calm, luxurious, and highly professional."
+  ]
+}
